@@ -122,7 +122,7 @@ Para os pontos amostrais dos Tipos III e IV, não foram considerados os critéri
 
 ## Coleta de dados ambientais
 
-Para caracterizar as condições ambientais de cada ponto amostral, foram avaliados quatro conjuntos de variáveis: (a) morfologia do local, (b) qualidade da água, (c) composição do sedimento e (d) estrutura do habitat marginal. A morfologia do local foi caracterizada por meio da medição da largura (cm) e da profundidade (cm) do curso d'água em três transectos selecionados aleatoriamente, utilizando uma trena métrica. A inclinação das margens foi classificada em quatro categorias: 1 para declives de até 20°, 2 para declives entre 20° e 30°, 3 para declives entre 30° e 50° e 4 para declives superiores a 50°. As variáveis em escala de bacia hidrográfica, como altitude, comprimento do curso d'água, forma dos ambientes e distância entre os pontos amostrais, foram obtidas por meio de GPS portátil e imagens de satélite [@medeiros2008]. A qualidade da água foi avaliada por meio de variáveis físico-químicas. Em campo, foram medidos o oxigênio dissolvido (mg/L) e a temperatura da água (°C), utilizando um oxímetro portátil (LUTRON DO-5510). A velocidade da corrente (m/s) foi estimada pelo método do flutuador, conforme descrito por @maitland1990. Em laboratório, no Laboratório de Ecologia da UEPB – Campus V, foram determinados os valores de pH (TECNOPON MPA-210), condutividade elétrica (TECNOPON MCS-150) e turbidez(PoliControl AP2000), a partir de amostras de água coletadas em cada ponto amostral.
+Para caracterizar as condições ambientais de cada ponto amostral, foram avaliados quatro conjuntos de variáveis: (a) morfologia do local, (b) qualidade da água, (c) composição do sedimento e (d) estrutura do habitat marginal. A morfologia do local foi caracterizada por meio da medição da largura (cm) e da profundidade (cm) do curso d'água em três transectos selecionados aleatoriamente, utilizando uma trena métrica. A inclinação das margens foi classificada em quatro categorias: 1 para declives de até 20°, 2 para declives entre 20° e 30°, 3 para declives entre 30° e 50° e 4 para declives superiores a 50°. As variáveis em escala de bacia hidrográfica, como altitude, comprimento do curso d'água, forma dos ambientes e distância entre os pontos amostrais, foram obtidas por meio de GPS portátil e imagens de satélite [@medeiros2008]. A qualidade da água foi avaliada por meio de variáveis físico-químicas. Em campo, foram medidos o oxigênio dissolvido (mg/L) e a temperatura da água (°C), utilizando um oxímetro portátil (LUTRON DO-5510). A velocidade da corrente (m/s) foi estimada pelo método do flutuador, conforme descrito por @maitland1990. Em laboratório, no Laboratório de Ecologia da UEPB – Campus V, foram determinados os valores de pH (TECNOPON MPA-210), condutividade elétrica (TECNOPON MCS-150) e turbidez (PoliControl AP2000), a partir de amostras de água coletadas em cada ponto amostral.
 
 A composição do sedimento e a estrutura física do habitat foram avaliadas seguindo os protocolos propostos por @pusey2004 e @mugodo2006, com adaptações de @medeiros2008. As estimativas foram realizadas em 9 a 12 quadrantes de um metro, distribuídos ao longo das margens dos cursos d'água, na interface terrestre-aquática, por meio de transectos paralelos às margens. Em cada quadrante, foi estimada visualmente a porcentagem de cobertura dos diferentes tipos de sedimento (lama, areia, seixos, cascalho fino, cascalho grosso, rochas e rocha matriz), bem como dos atributos relacionados à estrutura do habitat marginal e subaquático. Essas estimativas foram utilizadas para calcular a proporção média de cobertura (%) dos atributos avaliados. As variáveis relacionadas à estrutura do habitat incluíram macrófitas aquáticas, gramíneas marginais, serapilheira, algas aderidas e filamentosas, cobertura vegetal, vegetação submersa, liteira, detritos lenhosos, massas radiculares, raízes e galhos.
 
@@ -471,7 +471,7 @@ t_grps <- read.table("t_grps.csv",
                          na.strings = NA)
 ```
 
-As análises da comunidade zooplanctônica foram realizadas com base na densidade dos táxons, expressa em indivíduos por litro (ind/L), seguindo metodologia adaptada de @bowen2017. Inicialmente, a densidade de cada táxon foi calculada individualmente para cada uma das três subamostragens de habitat, considerando a razão entre o número de indivíduos registrados e o volume total de água filtrado, conforme a seguinte fórmula: $$
+As análises da comunidade zooplanctônica foram realizadas com base na densidade de indivíduos por táxon, expressa em indivíduos por litro (ind/L), seguindo metodologia adaptada de @bowen2017. Inicialmente, a densidade de cada táxon foi calculada individualmente para cada uma das três subamostragens de habitat, considerando a razão entre o número de indivíduos registrados e o volume total de água filtrado, conforme a seguinte fórmula: $$
 D_{sp} = \frac{N_{sp}}{V_f}
 $$ Em que *Dsp* corresponde à densidade do táxon, em indivíduos por litro; *Nsp* corresponde ao número de indivíduos do táxon registrado na amostra; e *Vf* corresponde ao volume total de água filtrado, em litros. Posteriormente, foi calculada a média da densidade dos táxons entre as três subamostragens de cada ponto amostral. Os dados de densidade foram, então, relativizados pelo total de cada coluna e transformados pelo arco seno da raiz quadrada, com o objetivo de reduzir a influência dos táxons mais abundantes e adequar os dados às análises estatísticas [@rocha2012].
 
@@ -571,7 +571,7 @@ m_dens_trns <- read.csv("m_dens_trns.csv",
                    na.strings = NA)
 ```
 
-A composição da comunidade zooplanctônica foi avaliada por meio da Análise de Escalonamento Multidimensional Não Métrico (NMDS), utilizando a matriz de densidade transformada. A NMDS foi realizada em duas dimensões, com até 100 inícios aleatórios, e foi utilizada para representar a organização da composição da comunidade entre os pontos amostrais e verificar sua distribuição em relação aos diferentes níveis de preservação ambiental [@clarke1993]. A diferença na composição da comunidade zooplanctônica entre os tipos, classificados segundo o nível de preservação (I, II, III e IV), foi avaliada por meio da Análise de Variância Multivariada Permutacional (PERMANOVA), com 999 permutações, aplicada à matriz transformada e padronizada (escore z), com distância euclidiana. O teste foi empregado para avaliar se existia variação na composição da comunidade em relação aos diferentes níveis de preservação ambiental. Foram realizadas comparações pareadas entre os tipos, com valores de *p* corrigidos pelo método de Holm, e a homogeneidade das dispersões entre os grupos foi verificada pelo teste de dispersão multivariada (PERMDISP), com 999 permutações [@anderson2001]. A identificação dos táxons associados aos diferentes grupos foi realizada por meio da Análise de Espécies Indicadoras (IndVal), com a função *multipatt* do pacote `indicspecies`, aplicada à matriz de densidade média e com significância testada por 999 permutações. A análise buscou identificar os táxons que apresentaram maior associação, isolada ou combinada, com os diferentes níveis de preservação ambiental [@dufrêne1997]. As preferências ecológicas dos táxons foram exploradas com a mesma função, baseada no coeficiente de correlação phi (r.g, corrigido para tamanhos desiguais de grupo), calculado sobre a matriz de presença e ausência, com 999 permutações. Foram considerados significativos os táxons com p ≤ 0,05.
+A composição da comunidade zooplanctônica foi avaliada por meio da Análise de Escalonamento Multidimensional Não Métrico (NMDS), utilizando a matriz de densidade transformada. A NMDS foi realizada em duas dimensões, com até 100 inícios aleatórios, e foi utilizada para representar a organização da composição da comunidade entre os pontos amostrais e verificar sua distribuição em relação aos diferentes níveis de preservação ambiental [@clarke1993]. A diferença na composição da comunidade zooplanctônica entre os tipos, classificados segundo o nível de preservação (I, II, III e IV), foi avaliada por meio da Análise de Variância Multivariada Permutacional (PERMANOVA), com 999 permutações, aplicada à matriz transformada e padronizada (escore z), com distância euclidiana. O teste foi empregado para avaliar se existia variação na composição da comunidade em relação aos diferentes níveis de preservação ambiental. Foram realizadas comparações pareadas entre os tipos, com valores de *p* corrigidos pelo método de Holm, e a homogeneidade das dispersões entre os grupos foi verificada pelo teste de dispersão multivariada (PERMDISP), com 999 permutações [@anderson2001]. A identificação dos táxons associados aos diferentes grupos foi realizada por meio da Análise de Espécies Indicadoras (IndVal), com a função `multipatt` do pacote `indicspecies`, aplicada à matriz de densidade média e com significância testada por 999 permutações. A análise buscou identificar os táxons que apresentaram maior associação, isolada ou combinada, com os diferentes níveis de preservação ambiental [@dufrêne1997]. As preferências ecológicas dos táxons foram exploradas com a mesma função, baseada no coeficiente de correlação phi (r.g, corrigido para tamanhos desiguais de grupo), calculado sobre a matriz de presença e ausência, com 999 permutações. Foram considerados significativos os táxons com p ≤ 0,05.
 
 A relação entre a composição da comunidade zooplanctônica e as variáveis ambientais foi avaliada por meio da Análise de Redundância (RDA), utilizando as matrizes comunitária e ambiental previamente transformadas [@legendre1998]. Antes da construção do modelo, a multicolinearidade entre as variáveis ambientais foi avaliada por meio do Fator de Inflação da Variância (VIF), utilizando a função `vif.cca`. Variáveis que apresentaram VIF \> 10 foram consideradas altamente colineares e excluídas da análise [@obrien2007]. Em seguida, as variáveis ambientais restantes foram submetidas ao procedimento de seleção *forward stepwise*, com o objetivo de identificar os preditores que melhor explicaram a variação na estrutura da comunidade zooplanctônica [@blanchet2008]. A significância da RDA e das variáveis selecionadas foi avaliada por meio de testes de permutação, permitindo verificar a contribuição dos preditores ambientais para a variação observada na comunidade [@legendre1998]. Todas as análises foram realizadas no ambiente de programação R [@rcoreteam2023], utilizando principalmente os pacotes `vegan` [@oksanen], `factoMineR`[@lê2008], `indicspecies` e `gplots`.
 
@@ -579,7 +579,7 @@ A relação entre a composição da comunidade zooplanctônica e as variáveis a
 
 ## Variáveis ambientais
 
-A condutividade média variou de 98,8 a 223 μS/cm, com maior valor medido no ponto 10, enquanto o pH esteve entre 5,1 a 6,9, com maiores valores nos pontos 14 e 15. A turbidez variou de 4,9 a 79,2 NTU, com maiores valores nos pontos 7, 12 e 13. Entre as características morfológicas, a velocidade da água variou de 0 a 0,41 m/s, com maiores valores nos pontos 14, 9, 12 e 7. A largura variou de 1,1 a 19,5 m, e a profundidade média, de 12,8 a 72,4 cm. A elevação variou de 41,5 a 112,8 m, enquanto a declividade média ficou entre 1,0 e 3,2. O ponto de referência (Ponto 1\*) apresentou velocidade de 0,1 m/s, profundidade de 12,8 cm, largura de 6,2 m e elevação de 107,1 m. A lama e a areia foram os principais componentes do substrato, com proporções médias variando de 1,7 a 100% e de 0 a 98,3%, respectivamente. A lama predominou nos pontos 1 e 2, enquanto a areia apresentou maior contribuição nos pontos 14, 9 e 10. O cascalho fino ocorreu em baixas proporções nos pontos 9, 10 e 13, e as rochas foram registradas apenas no ponto 12. A estrutura do habitat também variou entre os pontos. A cobertura vegetal apresentou médias entre 0,8 e 83,3%, com maiores valores nos pontos 7, 3, 2 e 5, enquanto o ponto 11 apresentou a menor cobertura vegetal. As massas de raízes atingiram 42,5% no ponto 5, enquanto as gramíneas e as macrófitas apresentaram maiores proporções no ponto 11, com 39,2% e 20,8%, respectivamente. A liteira variou de 1,7 a 18,3%, a vegetação submersa, de 0 a 16,7%, e as algas, de 0 a 19,2%. Os detritos apresentaram médias entre 4,2 e 30,8%, com maior contribuição no ponto de referência (@tbl-hab_gttable).
+A condutividade média variou de 98,8 a 223 μS/cm, com maior valor medido no ponto 10, enquanto o pH esteve entre 5,1 e 6,9, com maiores valores nos pontos 14 e 15. A turbidez variou de 4,9 a 79,2 NTU, com maiores valores nos pontos 7, 12 e 13. Entre as características morfológicas, a velocidade da água variou de 0 a 0,41 m/s, com maiores valores nos pontos 14, 9, 12 e 7. A largura variou de 1,1 a 19,5 m, e a profundidade média, de 12,8 a 72,4 cm. A elevação variou de 41,5 a 112,8 m, enquanto a declividade média ficou entre 1,0 e 3,2. O ponto de referência (Ponto 1\*) apresentou velocidade de 0,1 m/s, profundidade de 12,8 cm, largura de 6,2 m e elevação de 107,1 m. A lama e a areia foram os principais componentes do substrato, com proporções médias variando de 1,7 a 100% e de 0 a 98,3%, respectivamente. A lama predominou nos pontos 1 e 2, enquanto a areia apresentou maior contribuição nos pontos 14, 9 e 10. O cascalho fino ocorreu em baixas proporções nos pontos 9, 10 e 13, e as rochas foram registradas apenas no ponto 12. A estrutura do habitat também variou entre os pontos. A cobertura vegetal apresentou médias entre 0,8 e 83,3%, com maiores valores nos pontos 7, 3, 2 e 5, enquanto o ponto 11 apresentou a menor cobertura vegetal. As massas de raízes atingiram 42,5% no ponto 5, enquanto as gramíneas e as macrófitas apresentaram maiores proporções no ponto 11, com 39,2% e 20,8%, respectivamente. A liteira variou de 1,7 a 18,3%, a vegetação submersa, de 0 a 16,7%, e as algas, de 0 a 19,2%. Os detritos apresentaram médias entre 4,2 e 30,8%, com maior contribuição no ponto de referência (@tbl-hab_gttable).
 
 ```{r gttable_hab_excel}
 #| eval: false
@@ -603,11 +603,21 @@ m_hab_part <- read.csv("m_hab_part.csv",
                        row.names = 1,
                        header = TRUE,
                        na.strings = NA)
-t_grps <- read.csv("t_grps.csv",
-                   sep = ";", dec = ".",
-                   row.names = 1,
-                   header = TRUE,
-                   na.strings = NA)
+
+t_grps <- read.xlsx("data/rebio23-habitat.xlsx",
+                    rowNames = T,
+                    colNames = T,
+                    sheet = "grupos",
+                    rows = 2:98) #startRow = 2
+
+###### DELETANDO O PONTO 11
+del_rows <- c("C-C-P11-H1", "C-C-P11-H2", "C-C-P11-H3",
+              "S-C-P11-H1", "S-C-P11-H2", "S-C-P11-H3")
+del_rows
+
+##### em grupos
+t_grps <- t_grps[!(rownames(t_grps) %in% del_rows),]
+t_grps
 
 library(dplyr)
 library(tidyr)
@@ -680,7 +690,7 @@ gtsave(hab_gttable, "gt-hab_gttable_xlsx.html")
 saveRDS(hab_gttable, "gt-hab_gttable_xlsx.rds")
 ```
 
-A Análise de Componentes Principais (PCA) mostrou que os dois primeiros eixos explicaram 40,0% da variação total dos dados, sendo 23,2% pelo primeiro eixo (Dim1) e 16,8% pelo segundo eixo (Dim2). Em relação aos niveis de preservação os pontos do tipo I foram utilizado como referência para a interpretação, o tipo II apresentou maior aproximação na distribuição dos pontos, indicando semelhanças nas condições ambientais, principalmente quanto à elevação, à liteira e ao oxigênio dissolvido. O tipo III foi associado a características como largura do canal, vegetação submersa, gramíneas, macrófitas, lama e algas. O tipo IV apresentou maior dispersão dos pontos, com alguns deles localizados próximos às variáveis areia, velocidade da água e turbidez (@fig-PCA_fviz). Essas diferenças na distribuição entre os níveis de preservação foram corroboradas pela PERMANOVA, que identificou diferenças significativas nas condições ambientais entre os quatro tipos (*F* = 6,23; *R*² = 0,1786; *p* = 0,001), indicando que a classificação dos locais segundo o nível de preservação explicou 17,86% da variação ambiental. Nas comparações pareadas, foram observadas diferenças significativas entre os tipos I e III (*F* = 9,13; *R*² = 0,1858; *p* ajustado = 0,006), I e IV (*F* = 5,30; *R*² = 0,0925; *p* ajustado = 0,006), II e III (*F* = 4,05; *R*² = 0,1065; *p* ajustado = 0,006), II e IV (*F* = 3,46; *R*² = 0,0699; *p* ajustado = 0,006) e III e IV (*F* = 9,39; *R*² = 0,1182; *p* ajustado = 0,006). Não houve diferença significativa entre os tipos I e II (*F* = 2,03; *R*² = 0,1126; *p* ajustado = 0,094), resultado que acompanha a maior proximidade entre esses grupos observada na PCA. De modo geral, os resultados indicaram maior semelhança ambiental entre os tipos I e II, diferenças entre os tipos III e IV e os demais grupos e maior heterogeneidade na distribuição dos pontos do tipo IV.
+A Análise de Componentes Principais (PCA) mostrou que os dois primeiros eixos explicaram 40,0% da variação total dos dados, sendo 23,2% pelo primeiro eixo (Dim1) e 16,8% pelo segundo eixo (Dim2). Em relação aos níveis de preservação, os pontos do tipo I foram utilizados como referência para a interpretação. O tipo II apresentou maior aproximação na distribuição dos pontos, indicando semelhanças nas condições ambientais, principalmente quanto à elevação, à liteira e ao oxigênio dissolvido. O tipo III foi associado a características como largura do canal, vegetação submersa, gramíneas, macrófitas, lama e algas. O tipo IV apresentou maior dispersão dos pontos, com alguns deles localizados próximos às variáveis areia, velocidade da água e turbidez (@fig-PCA_fviz). Essas diferenças na distribuição entre os níveis de preservação foram corroboradas pela PERMANOVA, que identificou diferenças significativas nas condições ambientais entre os quatro tipos (*F* = 6,23; *R²* = 0,1786; *p* = 0,001), indicando que a classificação dos locais segundo o nível de preservação explicou 17,86% da variação ambiental. Nas comparações pareadas, foram observadas diferenças significativas entre os tipos I e III (*F* = 9,13; *R²* = 0,1858; *p* = 0,006), I e IV (*F* = 5,30; *R²* = 0,0925; *p* = 0,006), II e III (*F* = 4,05; *R²* = 0,1065; *p* = 0,006), II e IV (*F* = 3,46; *R²* = 0,0699; *p* = 0,006) e III e IV (*F* = 9,39; *R²* = 0,1182; *p* = 0,006). Não houve diferença significativa entre os tipos I e II (*F* = 2,03; *R²* = 0,1126; *p* = 0,094), resultado compatível com a maior proximidade entre esses grupos observada na PCA. A análise de dispersão multivariada (PERMDISP) também identificou diferenças significativas entre os tipos (*F* = 14,57; *p* = 0,001), associadas à maior dispersão dos pontos do tipo IV em relação ao centroide (4,79), que diferiu significativamente dos demais tipos. Os tipos I, II e III não apresentaram diferenças significativas entre si.
 
 ```{r env-PCA_fviz}
 #| eval: false
@@ -705,39 +715,12 @@ t_grps <- read.csv("t_grps.csv",
                    row.names = 1,
                    header = TRUE,
                    na.strings = NA)
+
 m_hab_trns <- read.csv("m_hab_trns.csv",
                        sep = ";", dec = ".",
                        row.names = 1,
                        header = TRUE,
                        na.strings = NA)
-
-####### matriz de média para habitat
-env_completo <- m_hab_trns
-library(tidyverse)
-m_hab <- env_completo %>%                    
-  replace(is.na(.), 0) %>%  #substitui todos os valores NA por 0
-  select(where(~sum(.) > 0)) %>%  #mantém apenas colunas cuja soma seja maior que 0
-  rownames_to_column("Grupos") %>%
-  mutate(Grupos = substr(Grupos, 1, 7),     
-         Grupos = factor(Grupos, levels = unique(Grupos))) %>% #mantém a ordem original dos grupos
-  group_by(Grupos) %>%                                       
-  summarise(across(everything(), mean),                     
-            .groups = "drop") %>%                            
-  column_to_rownames("Grupos")
-m_hab_trns <- m_hab
-
-######## grupos precisa ter o mesmo número de linhas
-###################### particionando grupos
-m_grups <- t_grps
-row.names(m_grups)
-pat <- "-H2" 
-m_grups <- m_grups[!grepl(pat, rownames(m_grups)), ] #exclui quem começa com pat
-pat <- "-H3" 
-m_grups <- m_grups[!grepl(pat, rownames(m_grups)), ] #exclui quem começa com pat
-################## deletando "H1"
-rownames(m_grups) <- gsub("-H1", "", rownames(m_grups))
-m_grups
-t_grps <- m_grups
 
 #PCA----
 
@@ -979,23 +962,49 @@ library(vegan)
 
 ########## organizando os dados
 
-t_grps <- read.csv(
-  "t_grps.csv",
-  sep = ";",
-  dec = ".",
-  row.names = 1,
-  header = TRUE,
-  na.strings = NA
-)
+#TABELA DE HABITAT----
 
-m_hab_trns <- read.csv(
-  "m_hab_trns.csv",
-  sep = ";",
-  dec = ".",
-  row.names = 1,
-  header = TRUE,
-  na.strings = NA
-)
+m_hab_part <- read.csv("m_hab_part.csv",
+                       sep = ";", dec = ".",
+                       row.names = 1,
+                       header = TRUE,
+                       na.strings = NA)
+
+###RELATIVIZAÇÕES E TRANSFORMAÇÕES----
+library(vegan)
+library(tidyverse)
+
+# Selecionando variáveis que começam com "w" ou "m"
+m_wm <- m_hab_part[, grep("^(w|m)", colnames(m_hab_part))]
+
+# Selecionando variáveis que começam com "s" ou "h"
+m_sh <- m_hab_part[, grep("^(s|h)", colnames(m_hab_part))]
+
+# Removendo os dois primeiros caracteres dos nomes das colunas
+colnames(m_wm) <- sub("^..", "", colnames(m_wm))
+colnames(m_sh) <- sub("^..", "", colnames(m_sh))
+
+# Transformações
+m_wm <- sqrt(m_wm)
+m_sh <- asin(sqrt(decostand(m_sh, method = "total", MARGIN = 2)))
+
+# Juntando tudo em uma única tabela
+m_hab_trns <- cbind(m_sh, m_wm)
+
+t_grps <- read.xlsx("data/rebio23-habitat.xlsx",
+                    rowNames = T,
+                    colNames = T,
+                    sheet = "grupos",
+                    rows = 2:98) #startRow = 2
+
+###### DELETANDO O PONTO 11
+del_rows <- c("C-C-P11-H1", "C-C-P11-H2", "C-C-P11-H3",
+              "S-C-P11-H1", "S-C-P11-H2", "S-C-P11-H3")
+del_rows
+
+##### em grupos
+t_grps <- t_grps[!(rownames(t_grps) %in% del_rows),]
+t_grps
 
 # Conferir se as amostras correspondem
 if (!setequal(rownames(t_grps), rownames(m_hab_trns))) {
@@ -1204,6 +1213,16 @@ kableExtra::save_kable(
   matrixstyle,
   "res/kb-perma-env_matrixstyle.html"
 )
+
+set.seed(123)
+disp_pares <- permutest(bd, pairwise = TRUE, permutations = 999)
+print(disp_pares)
+
+# Distância média ao centroide por grupo (para saber a direção)
+tapply(bd$distances, grupos, mean)
+
+# Alternativa paramétrica
+TukeyHSD(bd)
 ```
 
 ## Estrutura da comunidade
@@ -1233,6 +1252,7 @@ t_grps <- read.csv("t_grps.csv",
                    row.names = 1,
                    header = TRUE,
                    na.strings = NA)
+
 m_dens <- read.csv("m_dens.csv",
                    sep = ";", dec = ".",
                    row.names = 1,
@@ -1247,19 +1267,23 @@ library(forcats)
 library(openxlsx)
 library(Rcpp)
 
-####### matriz de média para comunidade
+
+####### matriz de soma para comunidade
 env_completo <- m_dens
+
 library(tidyverse)
-m_hab <- env_completo %>%                    
-  replace(is.na(.), 0) %>%  #substitui todos os valores NA por 0
-  select(where(~sum(.) > 0)) %>%  #mantém apenas colunas cuja soma seja maior que 0
+
+m_hab <- env_completo %>%
+  replace(is.na(.), 0) %>% 
+  select(where(~sum(.) > 0)) %>%
   rownames_to_column("Grupos") %>%
-  mutate(Grupos = substr(Grupos, 5, 7),     
-         Grupos = factor(Grupos, levels = unique(Grupos))) %>% #mantém a ordem original dos grupos
-  group_by(Grupos) %>%                                       
-  summarise(across(everything(), mean),                     
-            .groups = "drop") %>%                            
+  mutate(Grupos = substr(Grupos, 5, 7),
+         Grupos = factor(Grupos, levels = unique(Grupos))) %>%
+  group_by(Grupos) %>%
+  summarise(across(everything(), sum),
+            .groups = "drop") %>%
   column_to_rownames("Grupos")
+
 m_dens <- m_hab
 
 ######## grupos precisa ter o mesmo número de linhas
@@ -1508,7 +1532,7 @@ gt
 gtsave(gt, "Normalidade.html")
 ```
 
-Um total de 56 táxons distribuídos entre Rotifera, Cladocera e Copepoda foi registrado durante o período de estudo. Rotifera apresentou a maior riqueza taxonômica (40), seguido por Cladocera (12) e Copepoda (4), além dos estágios juvenis de copepoda náuplios e copepoditos. Entre os registros, Bdelloidea foi o único táxon presente em todos os pontos amostrados, com densidades médias (ind/L) que variaram de 0,9 no P13 a 2,3 no P4. A distribuição dos demais táxons foi mais restrita, com diferenças nas densidades médias entre os pontos. Entre os rotíferos, *Lecane curvicornis* apresentou densidade média de 2,0 no P11. Nesse mesmo ponto, *Lecane luna* apresentou 0,5, *Lecane cornuta* 0,4, *Brachionus patulus* 0,6 e *Polyarthra vulgaris* 0,5. *Platyias quadricornis* foi registrado no P6 e no P11, com densidade média de 0,6 em ambos os pontos. Outros rotíferos apresentaram densidades médias inferiores a 0,5, como *Lecane leontina*, com 0,2 no P4, e *Testudinella patina*, com 0,2 no P11. Entre os cladóceros, *Alonella dadayi* apresentou densidade média de 2,7 no P4, sendo o maior valor registrado para esse grupo. Nos demais pontos em que ocorreu, as densidades foram de 0,2 no P6, 0,3 no P11 e 0,1 nos P12 e P13. *Chydorus sp.* também apresentou maior densidade no P4, com 1,6, seguido pelo P11, com 0,9. Já *Alonella hamulata* apresentou densidade média de 0,5 no P4, enquanto *Macrothrix laticornis* e *Ilyocryptus spinifer* apresentaram, respectivamente, 0,7 e 0,7 no P11. *Diaphanosoma birgei* também se destacou nesse ponto, com densidade média de 1,1. Em relação a Copepoda, os estágios juvenis apresentaram as maiores densidades médias. Os náuplios atingiram 1,9 no P4 e 4,4 no P11. Para os copepoditos, as densidades médias foram de 6,6 no P4 e 4,5 no P11. Nos demais pontos em que foram registrados, os valores foram inferiores, variando de 0,1 a 0,8 para ambos os estágios. Entre os copépodes identificados em nível de gênero, *Paracyclops sp.* apresentou densidade média de 0,4 no P4, enquanto *Mesocyclops sp.* apresentou 0,3 nesse mesmo ponto. *Notodiaptomus sp.* apresentou densidade média de 0,2 no P11 (@tbl-spp_gttable).
+Um total de 56 táxons distribuídos entre Rotifera, Cladocera e Copepoda foi registrado durante o período de estudo. Rotifera apresentou a maior riqueza taxonômica (40), seguido por Cladocera (12) e Copepoda (4), além dos estágios juvenis de Copepoda, náuplios e copepoditos. Entre os registros, Bdelloidea foi o único táxon presente em todos os pontos amostrados, com densidades médias (ind/L) que variaram de 0,9 no P13 a 2,3 no P4. A distribuição dos demais táxons foi mais restrita, com diferenças nas densidades médias entre os pontos. Entre os rotíferos, *Lecane curvicornis* apresentou densidade média de 2,0 no P11. Nesse mesmo ponto, *Lecane luna* apresentou 0,5, *Lecane cornuta*, 0,4, *Brachionus patulus*, 0,6, e *Polyarthra vulgaris*, 0,5. *Platyias quadricornis* foi registrado nos pontos P6 e P11, com densidade média de 0,6 em ambos. Outros rotíferos apresentaram densidades médias inferiores a 0,5, como *Lecane leontina*, com 0,2 no P4, e *Testudinella patina*, com 0,2 no P11. Entre os cladóceros, *Alonella dadayi* apresentou densidade média de 2,7 no P4, sendo o maior valor registrado para esse grupo. Nos demais pontos em que ocorreu, as densidades foram de 0,2 no P6, 0,3 no P11 e 0,1 nos pontos P12 e P13. *Chydorus sp.* também apresentou maior densidade no P4, com 1,6, seguido pelo P11, com 0,9. Já *Disparalona lucianae* apresentou densidade média de 0,5 no P4, enquanto *Macrothrix laticornis* e *Ilyocryptus spinifer* apresentaram, respectivamente, 0,7 e 0,7 no P11. *Diaphanosoma birgei* também se destacou nesse ponto, com densidade média de 1,1. Em relação a Copepoda, os estágios juvenis apresentaram as maiores densidades médias. Os náuplios atingiram 1,9 no P4 e 4,4 no P11. Para os copepoditos, as densidades médias foram de 6,6 no P4 e 4,5 no P11. Nos demais pontos em que foram registrados, os valores foram inferiores, variando de 0,1 a 0,8 para ambos os estágios. Entre os copépodes identificados em nível de gênero, *Paracyclops sp.* apresentou densidade média de 0,4 no P4, enquanto *Mesocyclops sp.* apresentou 0,3 nesse mesmo ponto. *Notodiaptomus sp.* apresentou densidade média de 0,2 no P11 (@tbl-spp_gttable).
 
 ```{r list-comunidade}
 #| eval: false
@@ -1524,17 +1548,29 @@ Um total de 56 táxons distribuídos entre Rotifera, Cladocera e Copepoda foi re
 dev.off() #apaga os graficos, se houver algum
 rm(list=ls(all=TRUE)) #limpa a memória
 cat("\014") #limpa o console
+library(openxlsx)
 
-t_grps <- read.csv("t_grps.csv",
-                   sep = ";", dec = ".",
-                   row.names = 1,
-                   header = TRUE,
-                   na.strings = NA)
+t_grps <- read.xlsx("data/rebio23-habitat.xlsx",
+                    rowNames = T,
+                    colNames = T,
+                    sheet = "grupos",
+                    rows = 2:98) #startRow = 2
+
+###### DELETANDO O PONTO 11
+del_rows <- c("C-C-P11-H1", "C-C-P11-H2", "C-C-P11-H3",
+              "S-C-P11-H1", "S-C-P11-H2", "S-C-P11-H3")
+del_rows
+
+##### em grupos
+t_grps <- t_grps[!(rownames(t_grps) %in% del_rows),]
+t_grps
+
 m_dens <- read.csv("m_dens.csv",
                    sep = ";", dec = ".",
                    row.names = 1,
                    header = TRUE,
                    na.strings = NA)
+
 
 ##TABELA DA COMUNIDADE----
 
@@ -1569,46 +1605,50 @@ m_wide
 m_wide <- as.data.frame(m_wide)
 m_wide
 
-# Salvado m_wide
+# Salvando m_wide
 write.table(m_wide, "m_wide_spp.txt",
-            sep = ";", dec = ".", #"\t",
+            sep = ";", dec = ".",
             row.names = TRUE,
             quote = TRUE,
             append = FALSE)
+
 m_wide_spp <- read.table("m_wide_spp.txt",
-                  sep = ";", dec = ".",
-                  row.names = 1,
-                  header = TRUE,
-                  na.strings = NA)
+                         sep = ";", dec = ".",
+                         row.names = 1,
+                         header = TRUE,
+                         na.strings = NA)
 
 # Exportando dados para Excel
 library(openxlsx)
-#write.xlsx(m_wide_spp, file = "tabela da comunidade.xlsx", rowNames = FALSE)
+
 wb <- loadWorkbook("tabela da comunidade.xlsx")
 writeData(wb, sheet = "Sheet 1", x = m_wide_spp)
 saveWorkbook(wb, "tabela da comunidade.xlsx", overwrite = TRUE)
 
 # Tabela final ajustada no Excel
 library(readxl)
+
 spp_gttable <- read_excel(
-  path  = "tabela da comunidade.xlsx",
+  path = "tabela da comunidade.xlsx",
   sheet = "tabela_final",
-  col_names = T,
-  range = "A1:Q91") #ajustar para o tamanho da tabela final
-spp_gttable
+  col_names = TRUE,
+  range = "A1:Q91"
+)
+
 library(gt)
+
 spp_gttable <- gt(spp_gttable)
-spp_gttable <- sub_missing(spp_gttable,
-                      columns = everything(), missing_text = "")
-#spp_gttable <- fmt_number(spp_gttable,
-#                          columns = "F.O.(%)", decimals = 1)
-spp_gttable
+spp_gttable <- sub_missing(
+  spp_gttable,
+  columns = everything(),
+  missing_text = ""
+)
+
 gtsave(spp_gttable, "gt-spp_gttable_xlsx.html")
 saveRDS(spp_gttable, "gt-spp_gttable_xlsx.rds")
-
 ```
 
-A ordenação NMDS mostrou a distribuição das amostras da comunidade zooplanctônica entre os quatro tipos. Os tipos I e II ficaram próximos na ordenação, enquanto o tipo III apresentou uma posição intermediária entre os tipos I e IV. O tipo IV ocupou uma região mais distante dos demais e apresentou maior dispersão das amostras (@fig-NMDS). Apesar da separação visual entre os grupos, a PERMANOVA não identificou diferenças significativas na composição da comunidade zooplanctônica entre os quatro tipos (*F* = 0,8964; *R*² = 0,19645; *p* = 0,42). O modelo explicou 19,65% da variação na composição da comunidade, mas essa variação não foi estatisticamente significativa. Na análise de espécies indicadoras (IZA), apenas *Paracyclops sp.* apresentou associação significativa com a combinação dos tipos I, II e IV, com valor indicador de 0,986 (*p* = 0,027). Não foram identificados táxons indicadores significativos associados exclusivamente a um único tipo de ambiente. Já na análise de preferência ecológica, seis táxons apresentaram associações significativas: *Macrothrix laticornis* (*p* = 0,005) e *Lecane curvicornis* (*p* = 0,029) estiveram associados ao tipo IV, enquanto *Lecane lunaris* (*p* = 0,009), *Lecane luna* (*p* = 0,030), *Alona hamulata* (*p* = 0,046) e *Lecane cornuta* (*p* = 0,045) estiveram associados à combinação dos tipos III e IV.
+A ordenação NMDS mostrou a distribuição das amostras da comunidade zooplanctônica entre os quatro tipos. Os tipos I e II ficaram próximos na ordenação, enquanto o tipo III apresentou uma posição intermediária entre os tipos I e IV. O tipo IV ocupou uma região mais distante dos demais e apresentou maior dispersão das amostras (@fig-NMDS). Apesar da separação visual entre os grupos, a PERMANOVA não identificou diferenças significativas na composição da comunidade zooplanctônica entre os quatro tipos (*F* = 0,8964; *R²* = 0,19645; *p* = 0,42). O modelo explicou 19,65% da variação na composição da comunidade, mas essa variação não foi estatisticamente significativa. Na análise de espécies indicadoras (IZA), apenas *Paracyclops sp.* apresentou associação significativa com a combinação dos tipos I, II e IV, com valor indicador de 0,986 (*p* = 0,027). Não foram identificados táxons indicadores significativos associados exclusivamente a um único tipo de ambiente. Já na análise de preferência ecológica, seis táxons apresentaram associações significativas: *Macrothrix laticornis* (*p* = 0,005) e *Lecane curvicornis* (*p* = 0,029) estiveram associados ao tipo IV, enquanto *Lecane lunaris* (p = 0,009), *Lecane luna* (p = 0,030), *Disparalona lucianae* (p = 0,046) e *Lecane cornuta* (p = 0,045) estiveram associados à combinação dos tipos III e IV.
 
 ```{r ordenação-NMDS}
 #| eval: false
