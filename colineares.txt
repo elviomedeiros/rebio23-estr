@@ -1,7 +1,0 @@
- [1] "w.Temp_C"       "w.DO_mg.L"      "w.Vel_m.s"      "w.Cond_uS.cm"  
- [5] "w.Turb_ntu"     "w.pH"           "m.Elev_m"       "m.Slope"       
- [9] "m.Depth_max_cm" "m.Depth_avg_cm" "m.Depth_mar_cm" "m.Width_m"     
-[13] "s.Mud"          "s.Sand"         "s.Gravel_f"     "s.Rocks"       
-[17] "h.Macrophytes"  "h.Grass"        "h.Subm_veg"     "h.Overh_veg"   
-[21] "h.Leaf_l"       "h.Algae_f"      "h.Algae_a"      "h.Root_masses" 
-[25] "h.Debris_l"     "h.Debris_s"    
