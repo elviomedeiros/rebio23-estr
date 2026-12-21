@@ -3,15 +3,17 @@ project:
   output-dir: docs
 
 website:
-  title: "Manuscript"
+  title: "Projeto REBIO23-estr"
   navbar:
     left:
     - href: index.qmd
-      text: Manuscript
+      text: TCC
+    - href: ms_rebio23-estr.qmd
+      text: Manuscrito
     - href: script.qmd
       text: Script
     - href: about.qmd
-      text: About this MS
+      text: Sobre esse MS
 #    - icon: file-pdf
 #      text: PDF
 #      href: index.pdf
