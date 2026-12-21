@@ -114,7 +114,7 @@ Zooplankton was sampled at habitats within each sampling site, hereafter referre
 
 Environmental variables<!--# AMBIENTAIS --> were screened for multicollinearity and to identify redundant descriptors. Variables representing similar environmental information were also combined when appropriate, thereby reducing redundancy in the dataset [@legendre1998].
 
-```{r ZOOREBIO23_PART-ORG}
+```{r ZOOREBIO23_ESTR-ORG}
 #| eval: false
 #| message: false
 #| warning: false
@@ -228,7 +228,7 @@ m_hab <- read.csv("res_ms/m_hab_part.csv",
                   header = TRUE,
                   na.strings = NA)
 
-#ZOOREBIO23_PART - ORGANIZANDO DADOS DA COMUNIDADE----
+#ZOOREBIO23_ESTR - ORGANIZANDO DADOS DA COMUNIDADE----
 #####....----
 
 dev.off() #apaga os graficos, se houver algum
