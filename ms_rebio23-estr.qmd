@@ -276,13 +276,13 @@ write.table(m_dens, "res_ms/m_dens.csv",
             row.names = TRUE,
             quote = TRUE,
             append = FALSE)
-m_dens <- read.csv(res_ms/"m_dens.csv",
+m_dens <- read.csv("res_ms/m_dens.csv",
                    sep = ";", dec = ".",
                    row.names = 1,
                    header = TRUE,
                    na.strings = NA)
 
-#ZOOREBIO23_PART - MATRIZ DE CONTAGEM----
+#ZOOREBIO23_ESTR - MATRIZ DE CONTAGEM----
 #####....----
 
 library(openxlsx)
@@ -333,43 +333,9 @@ m_cont <- read.csv("res_ms/m_cont.csv",
                    header = TRUE,
                    na.strings = NA)
 m_cont
-
-#ZOOREBIO23_PART - ORGANIZANDO ESCALAS DA COMUNIDADE----
-#####....----
-
-dev.off() #apaga os graficos, se houver algum
-rm(list=ls(all=TRUE)) #limpa a memória
-cat("\014") #limpa o console
-
-library(openxlsx)
-
-##CARREGANDO MATRIZES BRUTAS----
-
-escalas <- read.xlsx("dados/rebio23-zoopl.xlsx",
-                   rowNames = T,
-                   colNames = T,
-                   sheet = "escalas_final",
-                   startRow = 2)
-
-rownames(escalas)
-del_rows <- c("C-C-P11-H1", "C-C-P11-H2", "C-C-P11-H3", "S-C-P11-H1", "S-C-P11-H2", "S-C-P11-H3")
-del_rows
-escalas <- escalas[!(row.names(escalas) %in% c(del_rows)),]
-
-write.table(escalas, "res_ms/m_esc.csv",
-            sep = ";", dec = ".", #"\t",
-            row.names = TRUE,
-            quote = TRUE,
-            append = FALSE)
-m_esc <- read.csv("res_ms/m_esc.csv",
-                   sep = ";", dec = ".",
-                   row.names = 1,
-                   header = TRUE,
-                   na.strings = NA)
-m_esc
 ```
 
-```{r ENV-REBIO23_PART-CORR}
+```{r ENV-REBIO23_ESTR-CORR}
 #| eval: false
 #| message: false
 #| warning: false
@@ -378,7 +344,7 @@ m_esc
 #| code-overflow: wrap
 #| code-summary: "Code: Correlations of environment data" 
 
-#REBIO23-part----
+#REBIO23-ESTR----
 
 ##ORGANIZANDO DADOS----
 
@@ -402,7 +368,7 @@ m_hab <- read.csv("res_ms/m_hab_part.csv",
 library(psych)
 colnames(m_hab)
 #png("res_ms/fig-h.hab_pairs.png")
-pairs.panels(m_hab[,1:8],
+pairs.panels(m_hab[,15:24],
              method = "pearson", # correlation method
              scale = FALSE, lm = FALSE,
              hist.col = "#00AFBB", pch = 19,
@@ -452,7 +418,7 @@ m_hab_part <- read.csv("res_ms/m_hab_part.csv",
                        na.strings = NA)
 ```
 
-```{r ENV-REBIO23_PART-CORR_TEST}
+```{r ENV-REBIO23_ESTR-CORR_TEST}
 #| eval: false
 #| message: false
 #| warning: false
@@ -519,7 +485,6 @@ m_hab_part <- read.csv("res_ms/m_hab_part.csv",
                        row.names = 1,
                        header = TRUE,
                        na.strings = NA)
-
 colnames(m_hab_part)
 
 ###RELATIVIZAÇÕES E TRANSFORMAÇÕES----
